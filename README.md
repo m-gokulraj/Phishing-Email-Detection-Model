@@ -1,0 +1,1 @@
+The Phishing Email Detection Model is a machine learning-based project that identifies fraudulent emails by analyzing content, links, and patterns. It classifies emails as phishing or legitimate, helping users avoid cyber threats while demonstrating practical applications of AI in cybersecurity.
